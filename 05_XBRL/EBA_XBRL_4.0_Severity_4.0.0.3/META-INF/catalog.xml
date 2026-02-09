@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog PUBLIC "-//OASIS//DTD Entity Resolution XML Catalog V1.0//EN" "http://www.oasis-open.org/committees/entity/release/1.0/catalog.dtd">
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+
+  <!--Reporting Taxonomies -->
+  <rewriteURI uriStartString="http://www.eba.europa.eu/eu/fr/xbrl/crr/fws/corep/4.0/set/" rewritePrefix="../www.eba.europa.eu/eu/fr/xbrl/crr/fws/corep/4.0/set/" />
+  <rewriteURI uriStartString="http://www.eba.europa.eu/eu/fr/xbrl/crr/fws/dora/4.0/set/" rewritePrefix="../www.eba.europa.eu/eu/fr/xbrl/crr/fws/dora/4.0/set/" />
+  <rewriteURI uriStartString="http://www.eba.europa.eu/eu/fr/xbrl/crr/fws/if/4.0/set/" rewritePrefix="../www.eba.europa.eu/eu/fr/xbrl/crr/fws/if/4.0/set/" />
+  <rewriteURI uriStartString="http://www.eba.europa.eu/eu/fr/xbrl/crr/fws/mica/4.0/set/" rewritePrefix="../www.eba.europa.eu/eu/fr/xbrl/crr/fws/mica/4.0/set/" />
+</catalog>
